@@ -31,4 +31,4 @@ n8n · Claude and Gemini APIs · Next.js · React · Node.js · Flutter · Swift
 
 I build by orchestrating AI coding agents (Claude Code). I write the spec, make the architecture calls, review and test; the agents write most of the code. I care about the parts that make AI usable in production: strict output formats, guardrails and fallbacks when a service is down.
 
-[LinkedIn](https://www.linkedin.com/in/dmytro-danyliuk-866590404)
+[CV (PDF)](CV_Dmytro_Danyliuk_AI_Automation_Engineer.pdf) · [LinkedIn](https://www.linkedin.com/in/dmytro-danyliuk-866590404)
